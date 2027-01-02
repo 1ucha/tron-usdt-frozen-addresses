@@ -9,15 +9,15 @@
 
 ## 最新数字
 
-这份数据里最新一笔冻结：2026-12-31（UTC 时间）。
+这份数据里最新一笔冻结：2027-01-02（UTC 时间）。
 
 | | |
 |---|---:|
-| 被冻结过的地址 | **9,787** |
-| 目前仍在黑名单上 | 8,776 |
+| 被冻结过的地址 | **9,790** |
+| 目前仍在黑名单上 | 8,779 |
 | 已解冻、目前不在黑名单上 | 1,011 |
 | 资金已被泰达销毁 | 1,314 个地址，累计 1,175,285,398 USDT |
-| 冻结中、未被销毁的地址里的 USDT | 3,619,475,993 |
+| 冻结中、未被销毁的地址里的 USDT | 3,620,294,529 |
 
 ## 文件
 
@@ -75,15 +75,15 @@ Updated once a day. Maintained by [1UCha](https://1ucha.com/en/), a free checker
 
 ## Latest numbers
 
-Latest freeze in this copy: 2026-12-31 (UTC).
+Latest freeze in this copy: 2027-01-02 (UTC).
 
 | | |
 |---|---:|
-| Addresses frozen at any time | **9,787** |
-| Still on the blacklist | 8,776 |
+| Addresses frozen at any time | **9,790** |
+| Still on the blacklist | 8,779 |
 | Unfrozen, and not on the blacklist now | 1,011 |
 | Funds destroyed by Tether | 1,314 addresses, 1,175,285,398 USDT in total |
-| USDT in addresses that are frozen and not destroyed | 3,619,475,993 |
+| USDT in addresses that are frozen and not destroyed | 3,620,294,529 |
 
 ## Files
 
